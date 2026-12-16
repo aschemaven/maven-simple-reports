@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated": "2026-12-16T02:00:34Z",
+ "updated": "2026-12-16T02:36:39Z",
  "reconciliation": {
   "date": "2026-12-16",
   "missed": 0,
@@ -94,7 +94,7 @@
    "build_url": "",
    "last_checked": "2026-12-16T01:58:42Z",
    "current_full_name": "AdityaRaj81/NidanPro-backend",
-   "build_checked": "2026-12-16T01:59:05Z",
+   "build_checked": "2026-12-16T02:36:28Z",
    "last_seen": "2026-08-31"
   },
   {
@@ -113,7 +113,7 @@
    "last_seen": "2026-12-16",
    "last_checked": "2026-12-16T01:58:38Z",
    "current_full_name": "Ahmed-Soliman33/bug-tracking-system-kafka",
-   "build_checked": "2026-12-16T01:59:05Z"
+   "build_checked": "2026-12-16T02:36:28Z"
   },
   {
    "repo": "Ahmed-Soliman33/bug_tracker_sw2",
@@ -131,7 +131,7 @@
    "last_seen": "2026-12-16",
    "last_checked": "2026-12-16T01:58:47Z",
    "current_full_name": "Ahmed-Soliman33/bug_tracker_sw2",
-   "build_checked": "2026-12-16T01:59:06Z"
+   "build_checked": "2026-12-16T02:36:28Z"
   },
   {
    "repo": "Akash243-Sadhukhan/Traffic_controll_system",
@@ -147,9 +147,9 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:07Z",
+   "last_checked": "2026-12-16T02:35:52Z",
    "current_full_name": "Akash243-Sadhukhan/Traffic_controll_system",
-   "build_checked": "2026-12-16T01:59:06Z"
+   "build_checked": "2026-12-16T02:36:28Z"
   },
   {
    "repo": "AlexQS30/zapateria",
@@ -164,9 +164,9 @@
    "renamed_to": "",
    "build": "NONE",
    "build_url": "",
-   "last_checked": "2026-12-16T01:57:04Z",
+   "last_checked": "2026-12-16T02:35:50Z",
    "current_full_name": "AlexQS30/zapateria",
-   "build_checked": "2026-12-16T01:59:06Z"
+   "build_checked": "2026-12-16T02:36:28Z"
   },
   {
    "repo": "Amal-Abdulllah/trollyfull-graduation-project",
@@ -182,9 +182,9 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:07Z",
+   "last_checked": "2026-12-16T02:35:52Z",
    "current_full_name": "Amal-Abdulllah/trollyfull-graduation-project",
-   "build_checked": "2026-12-16T01:59:06Z"
+   "build_checked": "2026-12-16T02:36:29Z"
   },
   {
    "repo": "AmosAidoo/akitadb",
@@ -199,9 +199,9 @@
    "renamed_to": "",
    "build": "SUCCESS",
    "build_url": "https://github.com/AmosAidoo/akitadb/actions/runs/27448394406",
-   "last_checked": "2026-12-16T01:57:08Z",
+   "last_checked": "2026-12-16T02:35:53Z",
    "current_full_name": "AmosAidoo/akitadb",
-   "build_checked": "2026-12-16T01:59:06Z",
+   "build_checked": "2026-12-16T02:36:29Z",
    "last_seen": "2026-11-13",
    "build_workflow": "CI"
   },
@@ -219,9 +219,9 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:09Z",
+   "last_checked": "2026-12-16T02:35:54Z",
    "current_full_name": "AndreyD2003/NOVA.ing-Atencion_Medica_WS",
-   "build_checked": "2026-12-16T01:59:06Z"
+   "build_checked": "2026-12-16T02:36:29Z"
   },
   {
    "repo": "AntonioST/jNeuroCarto",
@@ -236,9 +236,9 @@
    "renamed_to": "",
    "build": "NONE",
    "build_url": "",
-   "last_checked": "2026-12-16T01:57:09Z",
+   "last_checked": "2026-12-16T02:35:54Z",
    "current_full_name": "AntonioST/jNeuroCarto",
-   "build_checked": "2026-12-16T01:59:07Z",
+   "build_checked": "2026-12-16T02:36:29Z",
    "last_seen": "2026-12-16"
   },
   {
@@ -254,9 +254,9 @@
    "renamed_to": "",
    "build": "NONE",
    "build_url": "",
-   "last_checked": "2026-12-16T01:57:10Z",
+   "last_checked": "2026-12-16T02:35:55Z",
    "current_full_name": "Anujyadav911/github-org-access-report",
-   "build_checked": "2026-12-16T01:59:07Z",
+   "build_checked": "2026-12-16T02:36:29Z",
    "last_seen": "2026-08-31"
   },
   {
@@ -273,9 +273,9 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:12Z",
+   "last_checked": "2026-12-16T02:35:57Z",
    "current_full_name": "Anushangar-U/PAF-Project",
-   "build_checked": "2026-12-16T01:59:07Z"
+   "build_checked": "2026-12-16T02:36:30Z"
   },
   {
    "repo": "AocholAyoul9/NetProxi",
@@ -291,9 +291,9 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:12Z",
+   "last_checked": "2026-12-16T02:35:57Z",
    "current_full_name": "AocholAyoul9/NetProxi",
-   "build_checked": "2026-12-16T01:59:07Z"
+   "build_checked": "2026-12-16T02:36:30Z"
   },
   {
    "repo": "Apress/Java-23-for-Absolute-Beginners",
@@ -308,9 +308,9 @@
    "renamed_to": "",
    "build": "NONE",
    "build_url": "",
-   "last_checked": "2026-12-16T01:57:13Z",
+   "last_checked": "2026-12-16T02:35:58Z",
    "current_full_name": "Apress/Java-23-for-Absolute-Beginners",
-   "build_checked": "2026-12-16T01:59:07Z",
+   "build_checked": "2026-12-16T02:36:30Z",
    "last_seen": "2026-12-16"
   },
   {
@@ -326,9 +326,9 @@
    "renamed_to": "",
    "build": "NONE",
    "build_url": "",
-   "last_checked": "2026-12-16T01:57:16Z",
+   "last_checked": "2026-12-16T02:36:00Z",
    "current_full_name": "Arisgav/uamApp",
-   "build_checked": "2026-12-16T01:59:07Z",
+   "build_checked": "2026-12-16T02:36:30Z",
    "last_seen": "2026-12-16"
   },
   {
@@ -345,9 +345,9 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:16Z",
+   "last_checked": "2026-12-16T02:36:01Z",
    "current_full_name": "Arthicshan/PAF_PROJECT_2026",
-   "build_checked": "2026-12-16T01:59:07Z"
+   "build_checked": "2026-12-16T02:36:30Z"
   },
   {
    "repo": "ArthurAzoula/travel-order-resolver",
@@ -362,9 +362,9 @@
    "renamed_to": "",
    "build": "NONE",
    "build_url": "",
-   "last_checked": "2026-12-16T01:57:17Z",
+   "last_checked": "2026-12-16T02:36:02Z",
    "current_full_name": "ArthurAzoula/travel-order-resolver",
-   "build_checked": "2026-12-16T01:59:08Z",
+   "build_checked": "2026-12-16T02:36:30Z",
    "last_seen": "2026-10-31"
   },
   {
@@ -381,9 +381,9 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:18Z",
+   "last_checked": "2026-12-16T02:36:03Z",
    "current_full_name": "BenSlabbert/git-version-extension",
-   "build_checked": "2026-12-16T01:59:08Z"
+   "build_checked": "2026-12-16T02:36:30Z"
   },
   {
    "repo": "BenSlabbert/vertx-dagger-bom",
@@ -399,9 +399,9 @@
    "build": "SUCCESS",
    "build_url": "https://github.com/BenSlabbert/vertx-dagger-bom/actions/runs/49208681163",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:19Z",
+   "last_checked": "2026-12-16T02:36:03Z",
    "current_full_name": "BenSlabbert/vertx-dagger-bom",
-   "build_checked": "2026-12-16T01:59:08Z",
+   "build_checked": "2026-12-16T02:36:31Z",
    "build_workflow": "Build"
   },
   {
@@ -418,9 +418,9 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-12-13",
-   "last_checked": "2026-12-16T01:57:19Z",
+   "last_checked": "2026-12-16T02:36:03Z",
    "current_full_name": "BenSlabbert/vertx-dagger-web",
-   "build_checked": "2026-12-16T01:59:08Z"
+   "build_checked": "2026-12-16T02:36:31Z"
   },
   {
    "repo": "Bexerlmao/XCTO",
@@ -435,9 +435,9 @@
    "renamed_to": "Bexerlmao-Labs/XCTO",
    "build": "SUCCESS",
    "build_url": "https://github.com/Bexerlmao-Labs/XCTO/actions/runs/45364228356",
-   "last_checked": "2026-12-16T01:57:25Z",
+   "last_checked": "2026-12-16T02:36:09Z",
    "current_full_name": "Bexerlmao-Labs/XCTO",
-   "build_checked": "2026-12-16T01:59:08Z",
+   "build_checked": "2026-12-16T02:36:31Z",
    "last_seen": "2026-10-25",
    "build_workflow": "Build & Deploy"
   },
@@ -454,9 +454,9 @@
    "renamed_to": "",
    "build": "NONE",
    "build_url": "",
-   "last_checked": "2026-12-16T01:57:23Z",
+   "last_checked": "2026-12-16T02:36:07Z",
    "current_full_name": "BrunoPassuello/ProfessorOrganizado",
-   "build_checked": "2026-12-16T01:59:09Z",
+   "build_checked": "2026-12-16T02:36:32Z",
    "last_seen": "2026-10-31"
   },
   {
@@ -472,9 +472,9 @@
    "renamed_to": "",
    "build": "NONE",
    "build_url": "",
-   "last_checked": "2026-12-16T01:57:23Z",
+   "last_checked": "2026-12-16T02:36:07Z",
    "current_full_name": "CodeByNajib/billigtshirt-webshop",
-   "build_checked": "2026-12-16T01:59:09Z",
+   "build_checked": "2026-12-16T02:36:32Z",
    "last_seen": "2026-11-30"
   },
   {
@@ -490,7 +490,7 @@
    "renamed_to": "",
    "build": "SUCCESS",
    "build_url": "https://github.com/CodeNameSJ/AirlineReservationSystem/actions/runs/24319450099",
-   "last_checked": "2026-12-16T01:57:25Z",
+   "last_checked": "2026-12-16T02:36:09Z",
    "current_full_name": "CodeNameSJ/AirlineReservationSystem",
    "build_checked": "2026-12-16T01:59:10Z",
    "last_seen": "2026-08-31",
@@ -509,7 +509,7 @@
    "renamed_to": "",
    "build": "NONE",
    "build_url": "",
-   "last_checked": "2026-12-16T01:57:25Z",
+   "last_checked": "2026-12-16T02:36:09Z",
    "current_full_name": "Codzs-Architecture/java-admin-service",
    "build_checked": "2026-12-16T01:59:11Z",
    "last_seen": "2026-12-16"
@@ -527,7 +527,7 @@
    "renamed_to": "",
    "build": "NONE",
    "build_url": "",
-   "last_checked": "2026-12-16T01:57:25Z",
+   "last_checked": "2026-12-16T02:36:09Z",
    "current_full_name": "Codzs-Architecture/java-authorization-service",
    "build_checked": "2026-12-16T01:59:11Z",
    "last_seen": "2026-12-16"
@@ -545,7 +545,7 @@
    "renamed_to": "",
    "build": "NONE",
    "build_url": "",
-   "last_checked": "2026-12-16T01:57:25Z",
+   "last_checked": "2026-12-16T02:36:09Z",
    "current_full_name": "Codzs-Architecture/java-client-resource-service",
    "build_checked": "2026-12-16T01:59:12Z",
    "last_seen": "2026-12-16"
@@ -563,7 +563,7 @@
    "renamed_to": "",
    "build": "NONE",
    "build_url": "",
-   "last_checked": "2026-12-16T01:57:26Z",
+   "last_checked": "2026-12-16T02:36:10Z",
    "current_full_name": "Codzs-Architecture/java-codzs-framework",
    "build_checked": "2026-12-16T01:59:12Z",
    "last_seen": "2026-12-16"
@@ -581,7 +581,7 @@
    "renamed_to": "",
    "build": "NONE",
    "build_url": "",
-   "last_checked": "2026-12-16T01:57:26Z",
+   "last_checked": "2026-12-16T02:36:10Z",
    "current_full_name": "Codzs-Architecture/java-resource-service",
    "build_checked": "2026-12-16T01:59:12Z",
    "last_seen": "2026-12-16"
@@ -600,7 +600,7 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-11-06",
-   "last_checked": "2026-12-16T01:57:27Z",
+   "last_checked": "2026-12-16T02:36:11Z",
    "current_full_name": "Cristianoaf81GIT/reservashotel_jakartaee9",
    "build_checked": "2026-12-16T01:59:12Z"
   },
@@ -617,7 +617,7 @@
    "renamed_to": "",
    "build": "NONE",
    "build_url": "",
-   "last_checked": "2026-12-16T01:57:27Z",
+   "last_checked": "2026-12-16T02:36:11Z",
    "current_full_name": "Cristianoaf81GIT/testes_unitarios_java",
    "build_checked": "2026-12-16T01:59:12Z",
    "last_seen": "2026-10-26"
@@ -636,7 +636,7 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-07-30",
-   "last_checked": "2026-12-16T01:57:27Z",
+   "last_checked": "2026-12-16T02:36:11Z",
    "current_full_name": "DPKhang13/BE_Horse-Racing-Tournament-Management-System",
    "build_checked": "2026-12-16T01:59:13Z"
   },
@@ -1341,7 +1341,7 @@
    "renamed_to": "",
    "build": "SUCCESS",
    "build_url": "https://github.com/MorphiaOrg/morphia/actions/runs/49472762901",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "last_checked": "2026-12-16T01:58:03Z",
    "current_full_name": "MorphiaOrg/morphia",
    "build_checked": "2026-12-16T01:59:31Z",
@@ -3536,7 +3536,7 @@
    "renamed_to": "",
    "build": "FAILURE",
    "build_url": "https://github.com/danhdev/lms-system/actions/runs/27113011701",
-   "last_checked": "2026-12-16T01:57:04Z",
+   "last_checked": "2026-12-16T02:35:50Z",
    "current_full_name": "danhdev/lms-system",
    "build_checked": "2026-12-16T02:00:18Z",
    "last_seen": "2026-08-31",
@@ -3555,7 +3555,7 @@
    "renamed_to": "",
    "build": "NONE",
    "build_url": "",
-   "last_checked": "2026-12-16T01:57:04Z",
+   "last_checked": "2026-12-16T02:35:50Z",
    "current_full_name": "danielzayas/danielzayas__okhttp.8e0cc1b3",
    "build_checked": "2026-12-16T02:00:20Z",
    "last_seen": "2026-12-16"
@@ -3573,7 +3573,7 @@
    "renamed_to": "",
    "build": "NONE",
    "build_url": "",
-   "last_checked": "2026-12-16T01:57:04Z",
+   "last_checked": "2026-12-16T02:35:50Z",
    "current_full_name": "danielzayas/square__okhttp.8e0cc1b3",
    "build_checked": "2026-12-16T02:00:20Z",
    "last_seen": "2026-12-16"
@@ -3592,7 +3592,7 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-12-15",
-   "last_checked": "2026-12-16T01:57:05Z",
+   "last_checked": "2026-12-16T02:35:51Z",
    "current_full_name": "danthe1st/maven-repro",
    "build_checked": "2026-12-16T02:00:21Z"
   },
@@ -3610,7 +3610,7 @@
    "build": "FAILURE",
    "build_url": "https://github.com/darshangm1/Smart-Service-Platform/actions/runs/24019588220",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:05Z",
+   "last_checked": "2026-12-16T02:35:51Z",
    "current_full_name": "darshangm1/Smart-Service-Platform",
    "build_checked": "2026-12-16T02:00:22Z",
    "build_workflow": "CI"
@@ -3629,7 +3629,7 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:06Z",
+   "last_checked": "2026-12-16T02:35:51Z",
    "current_full_name": "delanym/MENFORCER-475",
    "build_checked": "2026-12-16T02:00:25Z"
   },
@@ -3647,7 +3647,7 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-12-13",
-   "last_checked": "2026-12-16T01:57:06Z",
+   "last_checked": "2026-12-16T02:35:52Z",
    "current_full_name": "devhalos/genesis",
    "build_checked": "2026-12-16T02:00:26Z"
   },
@@ -3665,7 +3665,7 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:06Z",
+   "last_checked": "2026-12-16T02:35:52Z",
    "current_full_name": "dhinojosa/nfjs-java-tdd",
    "build_checked": "2026-12-16T02:00:27Z"
   },
@@ -3683,7 +3683,7 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-12-15",
-   "last_checked": "2026-12-16T01:57:06Z",
+   "last_checked": "2026-12-16T02:35:52Z",
    "current_full_name": "diegri/maven-basic-example",
    "build_checked": "2026-12-16T02:00:27Z"
   },
@@ -3701,7 +3701,7 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-07-16",
-   "last_checked": "2026-12-16T01:57:07Z",
+   "last_checked": "2026-12-16T02:35:52Z",
    "current_full_name": "dnnnt/Web-Service-REST",
    "build_checked": "2026-08-10T07:28:23Z",
    "gone_since": "2026-08-11"
@@ -3720,7 +3720,7 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-12-13",
-   "last_checked": "2026-12-16T01:57:07Z",
+   "last_checked": "2026-12-16T02:35:53Z",
    "current_full_name": "doggentle/doggentle",
    "build_checked": "2026-12-16T02:00:28Z"
   },
@@ -3737,7 +3737,7 @@
    "renamed_to": "",
    "build": "NONE",
    "build_url": "",
-   "last_checked": "2026-12-16T01:57:08Z",
+   "last_checked": "2026-12-16T02:35:53Z",
    "current_full_name": "dolartand/innowise-user-service",
    "build_checked": "2026-12-16T02:00:29Z",
    "last_seen": "2026-10-25"
@@ -3756,7 +3756,7 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:08Z",
+   "last_checked": "2026-12-16T02:35:54Z",
    "current_full_name": "ducthin/LetCookGear",
    "build_checked": "2026-12-16T02:00:29Z"
   },
@@ -3773,7 +3773,7 @@
    "renamed_to": "",
    "build": "NONE",
    "build_url": "",
-   "last_checked": "2026-12-16T01:57:08Z",
+   "last_checked": "2026-12-16T02:35:54Z",
    "current_full_name": "dungtq2k5/ams-backend",
    "build_checked": "2026-08-21T06:09:00Z",
    "gone_since": "2026-08-21"
@@ -3792,7 +3792,7 @@
    "build": "SUCCESS",
    "build_url": "https://github.com/duwaragie/it3030-paf-2026-smart-campus-group188/actions/runs/24929184608",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:10Z",
+   "last_checked": "2026-12-16T02:35:55Z",
    "current_full_name": "duwaragie/it3030-paf-2026-smart-campus-group188",
    "build_checked": "2026-12-16T02:00:29Z",
    "build_workflow": "2 Maven workflows, all agree"
@@ -3811,9 +3811,9 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-08-31",
-   "last_checked": "2026-12-16T01:57:28Z",
+   "last_checked": "2026-12-16T02:36:12Z",
    "current_full_name": "edwarddn/dinosaur-edward-game",
-   "build_checked": "2026-12-16T01:58:52Z"
+   "build_checked": "2026-12-16T02:36:16Z"
   },
   {
    "repo": "eelcodevlieger/mapimage",
@@ -3829,9 +3829,9 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:11Z",
+   "last_checked": "2026-12-16T02:35:56Z",
    "current_full_name": "eelcodevlieger/mapimage",
-   "build_checked": "2026-12-16T01:58:52Z"
+   "build_checked": "2026-12-16T02:36:16Z"
   },
   {
    "repo": "elide-dev/native-maven",
@@ -3847,9 +3847,9 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-11-18",
-   "last_checked": "2026-12-16T01:57:11Z",
+   "last_checked": "2026-12-16T02:35:56Z",
    "current_full_name": "elide-dev/native-maven",
-   "build_checked": "2026-12-16T01:58:53Z"
+   "build_checked": "2026-12-16T02:36:17Z"
   },
   {
    "repo": "elveahuang/examples",
@@ -3865,9 +3865,9 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-12-13",
-   "last_checked": "2026-12-16T01:57:11Z",
+   "last_checked": "2026-12-16T02:35:56Z",
    "current_full_name": "elveahuang/examples",
-   "build_checked": "2026-12-16T01:58:53Z"
+   "build_checked": "2026-12-16T02:36:17Z"
   },
   {
    "repo": "entropy-cloud/nop-entropy",
@@ -3883,9 +3883,9 @@
    "build": "FAILURE",
    "build_url": "https://github.com/entropy-cloud/nop-entropy/actions/runs/48441190577",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:11Z",
+   "last_checked": "2026-12-16T02:35:56Z",
    "current_full_name": "entropy-cloud/nop-entropy",
-   "build_checked": "2026-12-16T01:58:54Z",
+   "build_checked": "2026-12-16T02:36:18Z",
    "build_workflow": "2 Maven workflows, all agree"
   },
   {
@@ -3901,10 +3901,10 @@
    "renamed_to": "",
    "build": "NONE",
    "build_url": "",
-   "last_seen": "2026-12-14",
-   "last_checked": "2026-12-16T01:57:11Z",
+   "last_seen": "2026-12-16",
+   "last_checked": "2026-12-16T02:35:56Z",
    "current_full_name": "eugenp/tutorials",
-   "build_checked": "2026-12-16T01:58:54Z"
+   "build_checked": "2026-12-16T02:36:18Z"
   },
   {
    "repo": "evanchooly/graven",
@@ -3920,9 +3920,9 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:12Z",
+   "last_checked": "2026-12-16T02:35:57Z",
    "current_full_name": "evanchooly/graven",
-   "build_checked": "2026-12-16T01:58:54Z"
+   "build_checked": "2026-12-16T02:36:18Z"
   },
   {
    "repo": "extact-io/jjug-ccc-2026-spring",
@@ -3938,9 +3938,9 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-12-13",
-   "last_checked": "2026-12-16T01:57:12Z",
+   "last_checked": "2026-12-16T02:35:57Z",
    "current_full_name": "extact-io/jjug-ccc-2026-spring",
-   "build_checked": "2026-12-16T01:58:54Z"
+   "build_checked": "2026-12-16T02:36:18Z"
   },
   {
    "repo": "faermanj/anonymaise",
@@ -3956,9 +3956,9 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:12Z",
+   "last_checked": "2026-12-16T02:35:58Z",
    "current_full_name": "faermanj/anonymaise",
-   "build_checked": "2026-12-16T01:58:56Z"
+   "build_checked": "2026-12-16T02:36:20Z"
   },
   {
    "repo": "faermanj/cloud-daleks",
@@ -3974,9 +3974,9 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:28Z",
+   "last_checked": "2026-12-16T02:36:12Z",
    "current_full_name": "faermanj/cloud-daleks",
-   "build_checked": "2026-12-16T01:58:56Z"
+   "build_checked": "2026-12-16T02:36:20Z"
   },
   {
    "repo": "flowlogix/arq-reproducers",
@@ -3992,9 +3992,9 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:28Z",
+   "last_checked": "2026-12-16T02:36:12Z",
    "current_full_name": "flowlogix/arq-reproducers",
-   "build_checked": "2026-12-16T01:58:56Z"
+   "build_checked": "2026-12-16T02:36:20Z"
   },
   {
    "repo": "flowlogix/cdi-tck-reproducer",
@@ -4010,7 +4010,7 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-08-06",
-   "last_checked": "2026-12-16T01:57:13Z",
+   "last_checked": "2026-12-16T02:35:58Z",
    "current_full_name": "flowlogix/cdi-tck-reproducer",
    "build_checked": "2026-08-06T08:09:49Z",
    "gone_since": "2026-08-07"
@@ -4029,7 +4029,7 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-08-06",
-   "last_checked": "2026-12-16T01:57:13Z",
+   "last_checked": "2026-12-16T02:35:58Z",
    "current_full_name": "flowlogix/cdi-tck-reproducer-appcontext",
    "build_checked": "2026-08-06T08:09:49Z",
    "gone_since": "2026-08-07"
@@ -4048,9 +4048,9 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-10-03",
-   "last_checked": "2026-12-16T01:57:14Z",
+   "last_checked": "2026-12-16T02:35:59Z",
    "current_full_name": "flowlogix/container-deploy-plugin",
-   "build_checked": "2026-12-16T01:58:56Z"
+   "build_checked": "2026-12-16T02:36:20Z"
   },
   {
    "repo": "flowlogix/ear-sample",
@@ -4065,9 +4065,9 @@
    "renamed_to": "",
    "build": "NONE",
    "build_url": "",
-   "last_checked": "2026-12-16T01:57:14Z",
+   "last_checked": "2026-12-16T02:35:59Z",
    "current_full_name": "flowlogix/ear-sample",
-   "build_checked": "2026-12-16T01:58:56Z",
+   "build_checked": "2026-12-16T02:36:20Z",
    "last_seen": "2026-09-26"
   },
   {
@@ -4083,9 +4083,9 @@
    "renamed_to": "",
    "build": "SUCCESS",
    "build_url": "https://github.com/flowlogix/flowlogix/actions/runs/34803319364",
-   "last_checked": "2026-12-16T01:57:14Z",
+   "last_checked": "2026-12-16T02:35:59Z",
    "current_full_name": "flowlogix/flowlogix",
-   "build_checked": "2026-12-16T01:58:56Z",
+   "build_checked": "2026-12-16T02:36:20Z",
    "last_seen": "2026-09-25",
    "build_workflow": "CodeQL"
   },
@@ -4102,9 +4102,9 @@
    "renamed_to": "",
    "build": "NONE",
    "build_url": "",
-   "last_checked": "2026-12-16T01:57:15Z",
+   "last_checked": "2026-12-16T02:36:00Z",
    "current_full_name": "flowlogix/test-arq-suite",
-   "build_checked": "2026-12-16T01:58:57Z",
+   "build_checked": "2026-12-16T02:36:20Z",
    "last_seen": "2026-09-03"
   },
   {
@@ -4121,9 +4121,9 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-12-15",
-   "last_checked": "2026-12-16T01:57:15Z",
+   "last_checked": "2026-12-16T02:36:00Z",
    "current_full_name": "fofola1/CustomCraftingRecipesPlugin",
-   "build_checked": "2026-12-16T01:58:57Z"
+   "build_checked": "2026-12-16T02:36:20Z"
   },
   {
    "repo": "fuhouyu/base-framework",
@@ -4138,9 +4138,9 @@
    "renamed_to": "",
    "build": "NONE",
    "build_url": "",
-   "last_checked": "2026-12-16T01:57:15Z",
+   "last_checked": "2026-12-16T02:36:00Z",
    "current_full_name": "fuhouyu/base-framework",
-   "build_checked": "2026-12-16T01:58:57Z",
+   "build_checked": "2026-12-16T02:36:21Z",
    "last_seen": "2026-10-26"
   },
   {
@@ -4157,9 +4157,9 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-10-25",
-   "last_checked": "2026-12-16T01:57:15Z",
+   "last_checked": "2026-12-16T02:36:00Z",
    "current_full_name": "gabmeira/desafioForumHub",
-   "build_checked": "2026-12-16T01:58:57Z"
+   "build_checked": "2026-12-16T02:36:21Z"
   },
   {
    "repo": "gitApurv/CanineAI-Server",
@@ -4174,9 +4174,9 @@
    "renamed_to": "",
    "build": "NONE",
    "build_url": "",
-   "last_checked": "2026-12-16T01:57:15Z",
+   "last_checked": "2026-12-16T02:36:00Z",
    "current_full_name": "gitApurv/CanineAI-Server",
-   "build_checked": "2026-12-16T01:58:58Z",
+   "build_checked": "2026-12-16T02:36:21Z",
    "last_seen": "2026-08-31"
   },
   {
@@ -4193,9 +4193,9 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-12-15",
-   "last_checked": "2026-12-16T01:57:16Z",
+   "last_checked": "2026-12-16T02:36:01Z",
    "current_full_name": "gnodet/maven-bench",
-   "build_checked": "2026-12-16T01:58:58Z"
+   "build_checked": "2026-12-16T02:36:21Z"
   },
   {
    "repo": "google/adk-java",
@@ -4210,9 +4210,9 @@
    "renamed_to": "",
    "build": "FAILURE",
    "build_url": "https://github.com/google/adk-java/actions/runs/28073061701",
-   "last_checked": "2026-12-16T01:57:17Z",
+   "last_checked": "2026-12-16T02:36:02Z",
    "current_full_name": "google/adk-java",
-   "build_checked": "2026-12-16T01:58:58Z",
+   "build_checked": "2026-12-16T02:36:21Z",
    "last_seen": "2026-10-26",
    "build_workflow": "validation"
   },
@@ -4230,9 +4230,9 @@
    "build": "SUCCESS",
    "build_url": "https://github.com/grubeninspekteur/iskibal/actions/runs/47431855777",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:17Z",
+   "last_checked": "2026-12-16T02:36:02Z",
    "current_full_name": "grubeninspekteur/iskibal",
-   "build_checked": "2026-12-16T01:58:58Z",
+   "build_checked": "2026-12-16T02:36:21Z",
    "build_workflow": "CI"
   },
   {
@@ -4248,9 +4248,9 @@
    "renamed_to": "",
    "build": "NONE",
    "build_url": "",
-   "last_checked": "2026-12-16T01:57:17Z",
+   "last_checked": "2026-12-16T02:36:02Z",
    "current_full_name": "guylabs/plexus-utils-merge-xml-reproducer",
-   "build_checked": "2026-12-16T01:58:58Z",
+   "build_checked": "2026-12-16T02:36:21Z",
    "last_seen": "2026-12-16"
   },
   {
@@ -4267,9 +4267,9 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-12-13",
-   "last_checked": "2026-12-16T01:57:17Z",
+   "last_checked": "2026-12-16T02:36:02Z",
    "current_full_name": "handicraftsman/UUIDj47",
-   "build_checked": "2026-12-16T01:58:58Z"
+   "build_checked": "2026-12-16T02:36:22Z"
   },
   {
    "repo": "hantsy/jakartaee-ddd-example",
@@ -4284,9 +4284,9 @@
    "renamed_to": "",
    "build": "SUCCESS",
    "build_url": "https://github.com/hantsy/jakartaee-ddd-example/actions/runs/49282938538",
-   "last_checked": "2026-12-16T01:57:18Z",
+   "last_checked": "2026-12-16T02:36:03Z",
    "current_full_name": "hantsy/jakartaee-ddd-example",
-   "build_checked": "2026-12-16T01:58:58Z",
+   "build_checked": "2026-12-16T02:36:22Z",
    "last_seen": "2026-11-28",
    "build_workflow": "3 Maven workflows, all agree"
   },
@@ -4304,9 +4304,9 @@
    "build": "AMBIGUOUS",
    "build_url": "https://github.com/hantsy/jakartaee11-sandbox/actions",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:18Z",
+   "last_checked": "2026-12-16T02:36:03Z",
    "current_full_name": "hantsy/jakartaee11-sandbox",
-   "build_checked": "2026-12-16T01:58:58Z",
+   "build_checked": "2026-12-16T02:36:22Z",
    "build_workflow": "9 Maven workflows: 7 SUCCESS, 2 FAILURE"
   },
   {
@@ -4322,9 +4322,9 @@
    "renamed_to": "",
    "build": "AMBIGUOUS",
    "build_url": "https://github.com/hantsy/jakartaee11-starter-boilerplate/actions",
-   "last_checked": "2026-12-16T01:57:28Z",
+   "last_checked": "2026-12-16T02:36:13Z",
    "current_full_name": "hantsy/jakartaee11-starter-boilerplate",
-   "build_checked": "2026-12-16T01:58:59Z",
+   "build_checked": "2026-12-16T02:36:22Z",
    "last_seen": "2026-12-16",
    "build_workflow": "9 Maven workflows: 5 SUCCESS, 4 FAILURE"
   },
@@ -4342,9 +4342,9 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:19Z",
+   "last_checked": "2026-12-16T02:36:04Z",
    "current_full_name": "hantsy/spring-puzzles",
-   "build_checked": "2026-12-16T01:58:59Z"
+   "build_checked": "2026-12-16T02:36:22Z"
   },
   {
    "repo": "hantsy/spring6-sandbox",
@@ -4360,9 +4360,9 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:18Z",
+   "last_checked": "2026-12-16T02:36:03Z",
    "current_full_name": "hantsy/spring6-sandbox",
-   "build_checked": "2026-12-16T01:59:02Z"
+   "build_checked": "2026-12-16T02:36:25Z"
   },
   {
    "repo": "hantsy/spring7-sandbox",
@@ -4378,9 +4378,9 @@
    "build": "SUCCESS",
    "build_url": "https://github.com/hantsy/spring7-sandbox/actions/runs/49048831905",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:18Z",
+   "last_checked": "2026-12-16T02:36:03Z",
    "current_full_name": "hantsy/spring7-sandbox",
-   "build_checked": "2026-12-16T01:59:06Z",
+   "build_checked": "2026-12-16T02:36:29Z",
    "build_workflow": "10 Maven workflows, all agree"
   },
   {
@@ -4397,7 +4397,7 @@
    "build": "SUCCESS",
    "build_url": "https://github.com/hantsy/vertx-sandbox/actions/runs/48930765446",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:19Z",
+   "last_checked": "2026-12-16T02:36:04Z",
    "current_full_name": "hantsy/vertx-sandbox",
    "build_checked": "2026-12-16T01:59:13Z",
    "build_workflow": "9 Maven workflows, all agree"
@@ -4416,7 +4416,7 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:20Z",
+   "last_checked": "2026-12-16T02:36:04Z",
    "current_full_name": "harshal5-dev/scaler-e-commerce-platform",
    "build_checked": "2026-12-16T01:59:13Z"
   },
@@ -4434,7 +4434,7 @@
    "build": "SUCCESS",
    "build_url": "https://github.com/hellman-and-hero/tdd-demy-hardware-sim/actions/runs/49259192414",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:21Z",
+   "last_checked": "2026-12-16T02:36:05Z",
    "current_full_name": "hellman-and-hero/tdd-demy-hardware-sim",
    "build_checked": "2026-12-16T01:59:13Z",
    "build_workflow": "Java CI with Maven"
@@ -4453,7 +4453,7 @@
    "build": "SUCCESS",
    "build_url": "https://github.com/helpermethod/zip-forge/actions/runs/36277469868",
    "last_seen": "2026-12-13",
-   "last_checked": "2026-12-16T01:57:22Z",
+   "last_checked": "2026-12-16T02:36:06Z",
    "current_full_name": "helpermethod/zip-forge",
    "build_checked": "2026-12-16T01:59:13Z",
    "build_workflow": "2 Maven workflows, all agree"
@@ -4472,7 +4472,7 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:21Z",
+   "last_checked": "2026-12-16T02:36:05Z",
    "current_full_name": "hereandnowai/web-scraper-java",
    "build_checked": "2026-12-16T01:59:14Z"
   },
@@ -4489,7 +4489,7 @@
    "renamed_to": "",
    "build": "SUCCESS",
    "build_url": "https://github.com/himnay/llm-chat/actions/runs/48261301396",
-   "last_checked": "2026-12-16T01:57:29Z",
+   "last_checked": "2026-12-16T02:36:13Z",
    "current_full_name": "himnay/llm-chat",
    "build_checked": "2026-12-16T01:59:14Z",
    "last_seen": "2026-08-31",
@@ -4508,7 +4508,7 @@
    "renamed_to": "",
    "build": "NONE",
    "build_url": "",
-   "last_checked": "2026-12-16T01:57:29Z",
+   "last_checked": "2026-12-16T02:36:13Z",
    "current_full_name": "himnay/llm-rag",
    "build_checked": "2026-12-16T01:59:15Z"
   },
@@ -4525,7 +4525,7 @@
    "renamed_to": "",
    "build": "",
    "build_url": "",
-   "last_checked": "2026-12-16T01:57:29Z"
+   "last_checked": "2026-12-16T02:36:13Z"
   },
   {
    "repo": "huu24/comic-be",
@@ -4540,7 +4540,7 @@
    "renamed_to": "",
    "build": "NONE",
    "build_url": "",
-   "last_checked": "2026-12-16T01:57:29Z",
+   "last_checked": "2026-12-16T02:36:13Z",
    "current_full_name": "huu24/comic-be",
    "build_checked": "2026-12-16T01:59:16Z",
    "last_seen": "2026-12-16"
@@ -7266,7 +7266,7 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-08-25",
-   "last_checked": "2026-12-16T01:57:22Z",
+   "last_checked": "2026-12-16T02:36:07Z",
    "current_full_name": "trayenel/web-server-x",
    "build_checked": "2026-12-16T02:00:22Z"
   },
@@ -7284,7 +7284,7 @@
    "build": "SUCCESS",
    "build_url": "https://github.com/ursaj/maven-4-bom-template/actions/runs/25642556689",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:22Z",
+   "last_checked": "2026-12-16T02:36:07Z",
    "current_full_name": "ursaj/maven-4-bom-template",
    "build_checked": "2026-12-16T02:00:22Z",
    "build_workflow": "Java CI with Maven"
@@ -7302,7 +7302,7 @@
    "renamed_to": "",
    "build": "NONE",
    "build_url": "",
-   "last_checked": "2026-12-16T01:57:22Z",
+   "last_checked": "2026-12-16T02:36:07Z",
    "current_full_name": "vRUZIx/Lab-Deploying-to-Render",
    "build_checked": "2026-12-16T02:00:22Z",
    "last_seen": "2026-10-25"
@@ -7339,7 +7339,7 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-10-04",
-   "last_checked": "2026-12-16T01:57:23Z",
+   "last_checked": "2026-12-16T02:36:08Z",
    "current_full_name": "valkyria-gk/vppps",
    "build_checked": "2026-12-16T02:00:23Z"
   },
@@ -7356,7 +7356,7 @@
    "renamed_to": "",
    "build": "SUCCESS",
    "build_url": "https://github.com/veithen/resolver-proxy-maven-plugin/actions/runs/49583467028",
-   "last_checked": "2026-12-16T01:57:24Z",
+   "last_checked": "2026-12-16T02:36:08Z",
    "current_full_name": "veithen/resolver-proxy-maven-plugin",
    "build_checked": "2026-12-16T02:00:23Z",
    "last_seen": "2026-08-31",
@@ -7375,7 +7375,7 @@
    "renamed_to": "",
    "build": "NONE",
    "build_url": "",
-   "last_checked": "2026-12-16T01:57:24Z",
+   "last_checked": "2026-12-16T02:36:08Z",
    "current_full_name": "verjithRavi/it3030-paf-2026-smart-campus-WE_202_2.1",
    "build_checked": "2026-12-16T02:00:23Z",
    "last_seen": "2026-08-31"
@@ -7394,7 +7394,7 @@
    "build": "NONE",
    "build_url": "",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:26Z",
+   "last_checked": "2026-12-16T02:36:10Z",
    "current_full_name": "vishwaksena-tarala/collab_notes",
    "build_checked": "2026-12-16T02:00:23Z"
   },
@@ -8143,7 +8143,7 @@
    "lastknown_version": "4.0.0-rc-6",
    "build": "FAILURE",
    "build_url": "https://github.com/PRL-PRG/r-compile-server/actions/runs/49167451116",
-   "build_checked": "2026-12-16T01:58:52Z",
+   "build_checked": "2026-12-16T02:36:16Z",
    "build_workflow": "Java CI with Maven"
   },
   {
@@ -8182,7 +8182,7 @@
    "lastknown_version": "4.1.0 (POM model)",
    "build": "NONE",
    "build_url": "",
-   "build_checked": "2026-12-16T01:58:53Z"
+   "build_checked": "2026-12-16T02:36:17Z"
   },
   {
    "repo": "tolguner/IsikCampusOS",
@@ -8220,7 +8220,7 @@
    "lastknown_version": "4.0.0",
    "build": "NONE",
    "build_url": "",
-   "build_checked": "2026-12-16T01:58:53Z"
+   "build_checked": "2026-12-16T02:36:17Z"
   },
   {
    "repo": "vikas-prajapatii/job-portal",
@@ -8239,7 +8239,7 @@
    "lastknown_version": "4.0.0-rc-5",
    "build": "NONE",
    "build_url": "",
-   "build_checked": "2026-12-16T01:58:54Z"
+   "build_checked": "2026-12-16T02:36:18Z"
   },
   {
    "repo": "xieemengxin/Cloud-Plus-Soybean",
@@ -8258,7 +8258,7 @@
    "lastknown_version": "4.0.0-rc-5",
    "build": "NONE",
    "build_url": "",
-   "build_checked": "2026-12-16T01:58:55Z"
+   "build_checked": "2026-12-16T02:36:18Z"
   },
   {
    "repo": "evanchooly/cartographer",
@@ -8277,7 +8277,7 @@
    "lastknown_version": "4.1.0 (POM model)",
    "build": "SUCCESS",
    "build_url": "https://github.com/evanchooly/cartographer/actions/runs/34917409439",
-   "build_checked": "2026-12-16T01:58:55Z",
+   "build_checked": "2026-12-16T02:36:19Z",
    "build_workflow": "Build Project"
   },
   {
@@ -8297,7 +8297,7 @@
    "lastknown_version": "4.1.0 (POM model)",
    "build": "NONE",
    "build_url": "",
-   "build_checked": "2026-12-16T01:58:55Z"
+   "build_checked": "2026-12-16T02:36:19Z"
   },
   {
    "repo": "appsbuildcommunity/school-club-management-system",
@@ -8375,7 +8375,7 @@
    "lastknown_version": "4.0.5",
    "build": "NONE",
    "build_url": "",
-   "build_checked": "2026-12-16T01:58:55Z"
+   "build_checked": "2026-12-16T02:36:19Z"
   },
   {
    "repo": "EfekaanBengi/internship-management-api",
@@ -8394,7 +8394,7 @@
    "lastknown_version": "4.1.0 (POM model)",
    "build": "NONE",
    "build_url": "",
-   "build_checked": "2026-12-16T01:58:55Z"
+   "build_checked": "2026-12-16T02:36:19Z"
   },
   {
    "repo": "jonesbusy/maven-oci-extension",
@@ -8413,7 +8413,7 @@
    "lastknown_version": "4.1.0 (POM model)",
    "build": "AMBIGUOUS",
    "build_url": "https://github.com/jonesbusy/maven-oci-extension/actions",
-   "build_checked": "2026-12-16T01:58:55Z",
+   "build_checked": "2026-12-16T02:36:19Z",
    "build_workflow": "2 Maven workflows: 1 SUCCESS, 1 FAILURE"
   },
   {
@@ -8433,7 +8433,7 @@
    "lastknown_version": "4.0.0-rc-5",
    "build": "SUCCESS",
    "build_url": "https://github.com/Thomasramos02/MpFitness/actions/runs/32870061440",
-   "build_checked": "2026-12-16T01:58:56Z",
+   "build_checked": "2026-12-16T02:36:20Z",
    "build_workflow": "CI"
   },
   {
@@ -8529,7 +8529,7 @@
    "lastknown_version": "4.0.0-rc-6",
    "build": "FAILURE",
    "build_url": "https://github.com/moamenhredeen/jlox/actions/runs/33136091177",
-   "build_checked": "2026-12-16T01:58:58Z",
+   "build_checked": "2026-12-16T02:36:22Z",
    "build_workflow": "Java ClI with Maven"
   },
   {
@@ -8549,7 +8549,7 @@
    "lastknown_version": "4.1.0 (POM model)",
    "build": "SUCCESS",
    "build_url": "https://github.com/huahill/vadmin/actions/runs/49234174233",
-   "build_checked": "2026-12-16T01:58:58Z",
+   "build_checked": "2026-12-16T02:36:22Z",
    "build_workflow": "3 Maven workflows, all agree"
   },
   {
@@ -8569,7 +8569,7 @@
    "lastknown_version": "4.0.0-rc-5",
    "build": "NONE",
    "build_url": "",
-   "build_checked": "2026-12-16T01:58:59Z"
+   "build_checked": "2026-12-16T02:36:23Z"
   },
   {
    "repo": "Java-Publications/Blog---Vaadin---Calendar-and-CalDav",
@@ -8588,7 +8588,7 @@
    "lastknown_version": "4.0.0-rc-5",
    "build": "NONE",
    "build_url": "",
-   "build_checked": "2026-12-16T01:59:00Z"
+   "build_checked": "2026-12-16T02:36:23Z"
   },
   {
    "repo": "Manikant2018/conversation-interaction-service",
@@ -8607,7 +8607,7 @@
    "lastknown_version": "4.0.0-rc-5",
    "build": "NONE",
    "build_url": "",
-   "build_checked": "2026-12-16T01:59:01Z"
+   "build_checked": "2026-12-16T02:36:24Z"
   },
   {
    "repo": "Siddd-hrr/Q-Print",
@@ -8626,7 +8626,7 @@
    "lastknown_version": "4.0.0-rc-5",
    "build": "NONE",
    "build_url": "",
-   "build_checked": "2026-12-16T01:59:01Z"
+   "build_checked": "2026-12-16T02:36:24Z"
   },
   {
    "repo": "VedadSiljic/Multi-Tenant-Leaderboard-Backend",
@@ -8645,7 +8645,7 @@
    "lastknown_version": "4.0.0-rc-5",
    "build": "NONE",
    "build_url": "",
-   "build_checked": "2026-12-16T01:59:01Z"
+   "build_checked": "2026-12-16T02:36:24Z"
   },
   {
    "repo": "gchape/gym-crm",
@@ -8664,7 +8664,7 @@
    "lastknown_version": "4.0.0-rc-5",
    "build": "SUCCESS",
    "build_url": "https://github.com/gchape/gym-crm/actions/runs/43188800210",
-   "build_checked": "2026-12-16T01:59:02Z",
+   "build_checked": "2026-12-16T02:36:25Z",
    "build_workflow": "Build and test"
   },
   {
@@ -8684,7 +8684,7 @@
    "lastknown_version": "4.0.0-rc-7",
    "build": "SUCCESS",
    "build_url": "https://github.com/hantsy/jakartaee-security-example/actions/runs/46851356167",
-   "build_checked": "2026-12-16T01:59:02Z",
+   "build_checked": "2026-12-16T02:36:25Z",
    "build_workflow": "2 Maven workflows, all agree"
   },
   {
@@ -8704,7 +8704,7 @@
    "lastknown_version": "4.0.0-rc-6",
    "build": "AMBIGUOUS",
    "build_url": "https://github.com/hantsy/jakartaee12-sandbox/actions",
-   "build_checked": "2026-12-16T01:59:03Z",
+   "build_checked": "2026-12-16T02:36:26Z",
    "build_workflow": "6 Maven workflows: 3 SUCCESS, 3 FAILURE"
   },
   {
@@ -8724,7 +8724,7 @@
    "lastknown_version": "4.0.0-rc-6",
    "build": "FAILURE",
    "build_url": "https://github.com/hantsy/jakartaee12-starter-boilerplate/actions/runs/33395520655",
-   "build_checked": "2026-12-16T01:59:03Z",
+   "build_checked": "2026-12-16T02:36:26Z",
    "build_workflow": "3 Maven workflows, all agree"
   },
   {
@@ -8744,7 +8744,7 @@
    "lastknown_version": "4.0.0-rc-7",
    "build": "SUCCESS",
    "build_url": "https://github.com/hantsy/spring-ddd-example/actions/runs/46205783592",
-   "build_checked": "2026-12-16T01:59:07Z",
+   "build_checked": "2026-12-16T02:36:30Z",
    "build_workflow": "build"
   },
   {
@@ -8752,7 +8752,7 @@
    "state": "active",
    "first_seen": "2026-08-29",
    "last_seen": "2026-08-31",
-   "last_checked": "2026-12-16T01:57:04Z",
+   "last_checked": "2026-12-16T02:35:50Z",
    "current_full_name": "himnay/llm-langchain4j",
    "renamed_to": "",
    "stars": 0,
@@ -8764,7 +8764,7 @@
    "lastknown_version": "4.0.0-rc-7",
    "build": "SUCCESS",
    "build_url": "https://github.com/himnay/llm-langchain4j/actions/runs/48261297409",
-   "build_checked": "2026-12-16T01:59:08Z",
+   "build_checked": "2026-12-16T02:36:31Z",
    "build_workflow": "CI"
   },
   {
@@ -8772,7 +8772,7 @@
    "state": "active",
    "first_seen": "2026-08-29",
    "last_seen": "2026-08-31",
-   "last_checked": "2026-12-16T01:57:05Z",
+   "last_checked": "2026-12-16T02:35:51Z",
    "current_full_name": "ikmdev/tinkar-schema",
    "renamed_to": "",
    "stars": 0,
@@ -8784,7 +8784,7 @@
    "lastknown_version": "4.0.0-rc-7",
    "build": "FAILURE",
    "build_url": "https://github.com/ikmdev/tinkar-schema/actions/runs/49589723153",
-   "build_checked": "2026-12-16T01:59:08Z",
+   "build_checked": "2026-12-16T02:36:31Z",
    "build_workflow": "Build Workflow -- main"
   },
   {
@@ -8792,7 +8792,7 @@
    "state": "active",
    "first_seen": "2026-08-29",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:06Z",
+   "last_checked": "2026-12-16T02:35:52Z",
    "current_full_name": "longhoanglekim/comic-backend",
    "renamed_to": "",
    "stars": 1,
@@ -8804,14 +8804,14 @@
    "lastknown_version": "4.0.0-rc-5",
    "build": "NONE",
    "build_url": "",
-   "build_checked": "2026-12-16T01:59:08Z"
+   "build_checked": "2026-12-16T02:36:32Z"
   },
   {
    "repo": "ritikrikm/ScenarioMesh",
    "state": "active",
    "first_seen": "2026-08-29",
    "last_seen": "2026-12-15",
-   "last_checked": "2026-12-16T01:57:06Z",
+   "last_checked": "2026-12-16T02:35:52Z",
    "current_full_name": "ritikrikm/ScenarioMesh",
    "renamed_to": "",
    "stars": 0,
@@ -8821,7 +8821,7 @@
    "source": null,
    "build": "SUCCESS",
    "build_url": "https://github.com/ritikrikm/ScenarioMesh/actions/runs/37069736422",
-   "build_checked": "2026-12-16T01:59:09Z",
+   "build_checked": "2026-12-16T02:36:32Z",
    "build_workflow": "9 Maven workflows, all agree"
   },
   {
@@ -8829,7 +8829,7 @@
    "state": "active",
    "first_seen": "2026-08-29",
    "last_seen": "2026-10-26",
-   "last_checked": "2026-12-16T01:57:07Z",
+   "last_checked": "2026-12-16T02:35:53Z",
    "current_full_name": "svenruppert/chronogrid",
    "renamed_to": "",
    "stars": 0,
@@ -8848,7 +8848,7 @@
    "state": "active",
    "first_seen": "2026-08-29",
    "last_seen": "2026-08-31",
-   "last_checked": "2026-12-16T01:57:08Z",
+   "last_checked": "2026-12-16T02:35:54Z",
    "current_full_name": "svenruppert/open-probatum",
    "renamed_to": "",
    "stars": 0,
@@ -8867,7 +8867,7 @@
    "state": "active",
    "first_seen": "2026-08-29",
    "last_seen": "2026-08-31",
-   "last_checked": "2026-12-16T01:57:26Z",
+   "last_checked": "2026-12-16T02:36:10Z",
    "current_full_name": "svenruppert/url-shortener-community",
    "renamed_to": "svenruppert/url-shortener-community",
    "stars": 1,
@@ -8886,7 +8886,7 @@
    "state": "active",
    "first_seen": "2026-08-29",
    "last_seen": "2026-08-31",
-   "last_checked": "2026-12-16T01:57:22Z",
+   "last_checked": "2026-12-16T02:36:07Z",
    "current_full_name": "twine12b/paymetv-app",
    "renamed_to": "",
    "stars": 0,
@@ -9137,7 +9137,7 @@
    "state": "active",
    "first_seen": "2026-09-08",
    "last_seen": "2026-12-13",
-   "last_checked": "2026-12-16T01:57:09Z",
+   "last_checked": "2026-12-16T02:35:54Z",
    "current_full_name": "CSAD-AC/Cronova",
    "renamed_to": "",
    "stars": 0,
@@ -9178,7 +9178,7 @@
    "state": "active",
    "first_seen": "2026-09-13",
    "last_seen": "2026-10-04",
-   "last_checked": "2026-12-16T01:57:09Z",
+   "last_checked": "2026-12-16T02:35:54Z",
    "current_full_name": "AdskiyPonchik/LeetCode-Codewars-Solutions",
    "renamed_to": "",
    "stars": 0,
@@ -9248,14 +9248,14 @@
    "lastknown_version": "4.0.0-rc-4",
    "build": "NONE",
    "build_url": "",
-   "build_checked": "2026-12-16T01:58:52Z"
+   "build_checked": "2026-12-16T02:36:16Z"
   },
   {
    "repo": "Gopakuma/e-commerce",
    "state": "active",
    "first_seen": "2026-09-18",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:11Z",
+   "last_checked": "2026-12-16T02:35:57Z",
    "current_full_name": "Gopakuma/e-commerce",
    "renamed_to": "",
    "stars": 1,
@@ -9274,7 +9274,7 @@
    "state": "active",
    "first_seen": "2026-09-23",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:11Z",
+   "last_checked": "2026-12-16T02:35:57Z",
    "current_full_name": "huahill/vadmin",
    "renamed_to": "",
    "stars": 2,
@@ -9313,7 +9313,7 @@
    "state": "active",
    "first_seen": "2026-09-26",
    "last_seen": "2026-09-26",
-   "last_checked": "2026-12-16T01:57:12Z",
+   "last_checked": "2026-12-16T02:35:58Z",
    "current_full_name": "ottlinger/mailclena",
    "renamed_to": "",
    "stars": 2,
@@ -9325,7 +9325,7 @@
    "lastknown_version": "4.0.0-rc-7",
    "build": "AMBIGUOUS",
    "build_url": "https://github.com/ottlinger/mailclena/actions",
-   "build_checked": "2026-12-16T01:58:52Z",
+   "build_checked": "2026-12-16T02:36:16Z",
    "build_workflow": "3 Maven workflows: 2 SUCCESS, 1 FAILURE"
   },
   {
@@ -9365,7 +9365,7 @@
    "lastknown_version": "4.1.0 (POM model)",
    "build": "SUCCESS",
    "build_url": "https://github.com/edwarddn/joule/actions/runs/48918078000",
-   "build_checked": "2026-12-16T01:58:52Z",
+   "build_checked": "2026-12-16T02:36:16Z",
    "build_workflow": "build"
   },
   {
@@ -9385,14 +9385,14 @@
    "lastknown_version": "4.0.0-rc-7",
    "build": "NONE",
    "build_url": "",
-   "build_checked": "2026-12-16T01:58:53Z"
+   "build_checked": "2026-12-16T02:36:17Z"
   },
   {
    "repo": "Ningchirsty/hotter-ai-platform",
    "state": "active",
    "first_seen": "2026-10-05",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:13Z",
+   "last_checked": "2026-12-16T02:35:59Z",
    "current_full_name": "Ningchirsty/hotter-ai-platform",
    "renamed_to": "",
    "stars": 0,
@@ -9463,7 +9463,7 @@
    "lastknown_version": "4.0.0-rc-5",
    "build": "NONE",
    "build_url": "",
-   "build_checked": "2026-12-16T01:58:55Z"
+   "build_checked": "2026-12-16T02:36:19Z"
   },
   {
    "repo": "temporal-rift/read-service",
@@ -9490,7 +9490,7 @@
    "state": "active",
    "first_seen": "2026-10-07",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:14Z",
+   "last_checked": "2026-12-16T02:35:59Z",
    "current_full_name": "ACANX/AHA",
    "renamed_to": "",
    "stars": 2,
@@ -9597,7 +9597,7 @@
    "source": null,
    "build": "NONE",
    "build_url": "",
-   "build_checked": "2026-12-16T01:58:52Z"
+   "build_checked": "2026-12-16T02:36:16Z"
   },
   {
    "repo": "lorisdj02/atl-backend",
@@ -9616,14 +9616,14 @@
    "lastknown_version": "4.0.0-rc-5",
    "build": "NONE",
    "build_url": "",
-   "build_checked": "2026-12-16T01:58:55Z"
+   "build_checked": "2026-12-16T02:36:19Z"
   },
   {
    "repo": "cont1nu1ty/guofeng-platform",
    "state": "gone",
    "first_seen": "2026-10-12",
    "last_seen": "2026-10-22",
-   "last_checked": "2026-12-16T01:57:15Z",
+   "last_checked": "2026-12-16T02:36:00Z",
    "current_full_name": "cont1nu1ty/guofeng-platform",
    "renamed_to": "",
    "stars": 0,
@@ -9850,7 +9850,7 @@
    "lastknown_version": "4.0.0",
    "build": "NONE",
    "build_url": "",
-   "build_checked": "2026-12-16T01:59:00Z"
+   "build_checked": "2026-12-16T02:36:23Z"
   },
   {
    "repo": "wuzh7/image-admin",
@@ -9876,7 +9876,7 @@
    "state": "active",
    "first_seen": "2026-10-26",
    "last_seen": "2026-12-13",
-   "last_checked": "2026-12-16T01:57:16Z",
+   "last_checked": "2026-12-16T02:36:01Z",
    "current_full_name": "Activity-Master/Client",
    "renamed_to": "",
    "stars": 0,
@@ -9895,7 +9895,7 @@
    "state": "active",
    "first_seen": "2026-10-26",
    "last_seen": "2026-11-04",
-   "last_checked": "2026-12-16T01:57:16Z",
+   "last_checked": "2026-12-16T02:36:01Z",
    "current_full_name": "Activity-Master/GeographyMaster",
    "renamed_to": "",
    "stars": 0,
@@ -9914,7 +9914,7 @@
    "state": "active",
    "first_seen": "2026-10-26",
    "last_seen": "2026-10-31",
-   "last_checked": "2026-12-16T01:57:16Z",
+   "last_checked": "2026-12-16T02:36:01Z",
    "current_full_name": "Activity-Master/ImageMaster",
    "renamed_to": "",
    "stars": 0,
@@ -9933,7 +9933,7 @@
    "state": "active",
    "first_seen": "2026-10-26",
    "last_seen": "2026-12-13",
-   "last_checked": "2026-12-16T01:57:16Z",
+   "last_checked": "2026-12-16T02:36:02Z",
    "current_full_name": "GuicedEE/BOM",
    "renamed_to": "",
    "stars": 0,
@@ -9952,7 +9952,7 @@
    "state": "active",
    "first_seen": "2026-10-26",
    "last_seen": "2026-12-13",
-   "last_checked": "2026-12-16T01:57:17Z",
+   "last_checked": "2026-12-16T02:36:02Z",
    "current_full_name": "GuicedEE/Client",
    "renamed_to": "",
    "stars": 0,
@@ -9971,7 +9971,7 @@
    "state": "active",
    "first_seen": "2026-10-26",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:18Z",
+   "last_checked": "2026-12-16T02:36:03Z",
    "current_full_name": "GuicedEE/Examples",
    "renamed_to": "",
    "stars": 0,
@@ -9990,7 +9990,7 @@
    "state": "active",
    "first_seen": "2026-10-26",
    "last_seen": "2026-11-02",
-   "last_checked": "2026-12-16T01:57:19Z",
+   "last_checked": "2026-12-16T02:36:04Z",
    "current_full_name": "GuicedEE/GuicedRabbit",
    "renamed_to": "",
    "stars": 0,
@@ -10009,7 +10009,7 @@
    "state": "active",
    "first_seen": "2026-10-26",
    "last_seen": "2026-11-28",
-   "last_checked": "2026-12-16T01:57:20Z",
+   "last_checked": "2026-12-16T02:36:04Z",
    "current_full_name": "GuicedEE/GuicedVertxSockets",
    "renamed_to": "",
    "stars": 1,
@@ -10028,7 +10028,7 @@
    "state": "active",
    "first_seen": "2026-10-26",
    "last_seen": "2026-10-31",
-   "last_checked": "2026-12-16T01:57:20Z",
+   "last_checked": "2026-12-16T02:36:04Z",
    "current_full_name": "GuicedEE/GuicedVertxWeb",
    "renamed_to": "",
    "stars": 0,
@@ -10047,7 +10047,7 @@
    "state": "active",
    "first_seen": "2026-10-26",
    "last_seen": "2026-11-28",
-   "last_checked": "2026-12-16T01:57:20Z",
+   "last_checked": "2026-12-16T02:36:05Z",
    "current_full_name": "GuicedEE/Health",
    "renamed_to": "",
    "stars": 0,
@@ -10066,7 +10066,7 @@
    "state": "active",
    "first_seen": "2026-10-26",
    "last_seen": "2026-12-02",
-   "last_checked": "2026-12-16T01:57:20Z",
+   "last_checked": "2026-12-16T02:36:05Z",
    "current_full_name": "GuicedEE/Parent",
    "renamed_to": "",
    "stars": 0,
@@ -10085,7 +10085,7 @@
    "state": "active",
    "first_seen": "2026-10-26",
    "last_seen": "2026-11-02",
-   "last_checked": "2026-12-16T01:57:21Z",
+   "last_checked": "2026-12-16T02:36:06Z",
    "current_full_name": "GuicedEE/Rest-Client",
    "renamed_to": "",
    "stars": 0,
@@ -10104,7 +10104,7 @@
    "state": "active",
    "first_seen": "2026-10-26",
    "last_seen": "2026-12-13",
-   "last_checked": "2026-12-16T01:57:21Z",
+   "last_checked": "2026-12-16T02:36:06Z",
    "current_full_name": "GuicedEE/Services",
    "renamed_to": "",
    "stars": 1,
@@ -10123,7 +10123,7 @@
    "state": "active",
    "first_seen": "2026-10-26",
    "last_seen": "2026-11-28",
-   "last_checked": "2026-12-16T01:57:24Z",
+   "last_checked": "2026-12-16T02:36:09Z",
    "current_full_name": "JWebMP/AgCharts-Enterprise",
    "renamed_to": "",
    "stars": 0,
@@ -10142,7 +10142,7 @@
    "state": "active",
    "first_seen": "2026-10-26",
    "last_seen": "2026-12-13",
-   "last_checked": "2026-12-16T01:57:25Z",
+   "last_checked": "2026-12-16T02:36:09Z",
    "current_full_name": "JWebMP/AgGrid",
    "renamed_to": "",
    "stars": 0,
@@ -10161,7 +10161,7 @@
    "state": "active",
    "first_seen": "2026-10-26",
    "last_seen": "2026-10-31",
-   "last_checked": "2026-12-16T01:57:25Z",
+   "last_checked": "2026-12-16T02:36:10Z",
    "current_full_name": "JWebMP/Core",
    "renamed_to": "",
    "stars": 8,
@@ -10180,7 +10180,7 @@
    "state": "active",
    "first_seen": "2026-10-26",
    "last_seen": "2026-12-13",
-   "last_checked": "2026-12-16T01:57:26Z",
+   "last_checked": "2026-12-16T02:36:11Z",
    "current_full_name": "JWebMP/FullCalendar",
    "renamed_to": "",
    "stars": 0,
@@ -10199,7 +10199,7 @@
    "state": "active",
    "first_seen": "2026-10-26",
    "last_seen": "2026-11-28",
-   "last_checked": "2026-12-16T01:57:26Z",
+   "last_checked": "2026-12-16T02:36:11Z",
    "current_full_name": "JWebMP/FullCalendarPro",
    "renamed_to": "",
    "stars": 0,
@@ -10218,7 +10218,7 @@
    "state": "active",
    "first_seen": "2026-10-26",
    "last_seen": "2026-12-13",
-   "last_checked": "2026-12-16T01:57:27Z",
+   "last_checked": "2026-12-16T02:36:11Z",
    "current_full_name": "JWebMP/JQuery",
    "renamed_to": "",
    "stars": 0,
@@ -10237,7 +10237,7 @@
    "state": "active",
    "first_seen": "2026-10-26",
    "last_seen": "2026-12-13",
-   "last_checked": "2026-12-16T01:57:27Z",
+   "last_checked": "2026-12-16T02:36:11Z",
    "current_full_name": "Til7701/Fluxus",
    "renamed_to": "",
    "stars": 0,
@@ -10257,7 +10257,7 @@
    "state": "active",
    "first_seen": "2026-10-26",
    "last_seen": "2026-12-13",
-   "last_checked": "2026-12-16T01:57:27Z",
+   "last_checked": "2026-12-16T02:36:12Z",
    "current_full_name": "myfear/the-main-thread",
    "renamed_to": "",
    "stars": 16,
@@ -10287,7 +10287,7 @@
    "lastknown_version": "4.0.0-rc-5",
    "build": "NONE",
    "build_url": "",
-   "build_checked": "2026-12-16T01:59:00Z"
+   "build_checked": "2026-12-16T02:36:24Z"
   },
   {
    "repo": "svenruppert/Blog-Vaadin-Deployment-on-Hetzner",
@@ -10306,7 +10306,7 @@
    "lastknown_version": "4.0.0-rc-5",
    "build": "NONE",
    "build_url": "",
-   "build_checked": "2026-12-16T01:59:00Z"
+   "build_checked": "2026-12-16T02:36:24Z"
   },
   {
    "repo": "tedyoung/jitterticket-act-2",
@@ -10421,7 +10421,7 @@
    "lastknown_version": "4.1.0 (POM model)",
    "build": "NONE",
    "build_url": "",
-   "build_checked": "2026-12-16T01:59:01Z"
+   "build_checked": "2026-12-16T02:36:25Z"
   },
   {
    "repo": "GuicedEE/GuicedInjection",
@@ -10440,14 +10440,14 @@
    "lastknown_version": "4.1.0 (POM model)",
    "build": "NONE",
    "build_url": "",
-   "build_checked": "2026-12-16T01:59:02Z"
+   "build_checked": "2026-12-16T02:36:25Z"
   },
   {
    "repo": "JWebMP/BOM",
    "state": "active",
    "first_seen": "2026-10-30",
    "last_seen": "2026-12-13",
-   "last_checked": "2026-12-16T01:57:07Z",
+   "last_checked": "2026-12-16T02:35:53Z",
    "current_full_name": "JWebMP/BOM",
    "renamed_to": "",
    "stars": 0,
@@ -10459,14 +10459,14 @@
    "lastknown_version": "4.1.0 (POM model)",
    "build": "NONE",
    "build_url": "",
-   "build_checked": "2026-12-16T01:59:02Z"
+   "build_checked": "2026-12-16T02:36:25Z"
   },
   {
    "repo": "JWebMP/Bootstrap",
    "state": "active",
    "first_seen": "2026-10-30",
    "last_seen": "2026-11-28",
-   "last_checked": "2026-12-16T01:57:07Z",
+   "last_checked": "2026-12-16T02:35:53Z",
    "current_full_name": "JWebMP/Bootstrap",
    "renamed_to": "",
    "stars": 0,
@@ -10478,14 +10478,14 @@
    "lastknown_version": "4.1.0 (POM model)",
    "build": "NONE",
    "build_url": "",
-   "build_checked": "2026-12-16T01:59:03Z"
+   "build_checked": "2026-12-16T02:36:26Z"
   },
   {
    "repo": "JWebMP/FontAwesomePro",
    "state": "active",
    "first_seen": "2026-10-30",
    "last_seen": "2026-12-13",
-   "last_checked": "2026-12-16T01:57:07Z",
+   "last_checked": "2026-12-16T02:35:53Z",
    "current_full_name": "JWebMP/FontAwesomePro",
    "renamed_to": "",
    "stars": 0,
@@ -10497,14 +10497,14 @@
    "lastknown_version": "4.1.0 (POM model)",
    "build": "NONE",
    "build_url": "",
-   "build_checked": "2026-12-16T01:59:04Z"
+   "build_checked": "2026-12-16T02:36:27Z"
   },
   {
    "repo": "JWebMP/Test-Library",
    "state": "active",
    "first_seen": "2026-10-30",
    "last_seen": "2026-10-31",
-   "last_checked": "2026-12-16T01:57:09Z",
+   "last_checked": "2026-12-16T02:35:55Z",
    "current_full_name": "JWebMP/Test-Library",
    "renamed_to": "",
    "stars": 0,
@@ -10516,14 +10516,14 @@
    "lastknown_version": "4.1.0 (POM model)",
    "build": "NONE",
    "build_url": "",
-   "build_checked": "2026-12-16T01:59:04Z"
+   "build_checked": "2026-12-16T02:36:27Z"
   },
   {
    "repo": "whskee/scuba-pal",
    "state": "active",
    "first_seen": "2026-10-30",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:09Z",
+   "last_checked": "2026-12-16T02:35:55Z",
    "current_full_name": "whskee/scuba-pal",
    "renamed_to": "",
    "stars": 0,
@@ -10535,7 +10535,7 @@
    "lastknown_version": "4.0.0-rc-4",
    "build": "NONE",
    "build_url": "",
-   "build_checked": "2026-12-16T01:59:06Z"
+   "build_checked": "2026-12-16T02:36:29Z"
   },
   {
    "repo": "GuicedEE/FaultTolerance",
@@ -10618,7 +10618,7 @@
    "state": "active",
    "first_seen": "2026-11-03",
    "last_seen": "2026-11-28",
-   "last_checked": "2026-12-16T01:57:04Z",
+   "last_checked": "2026-12-16T02:35:50Z",
    "current_full_name": "GuicedEE/RestServices",
    "renamed_to": "",
    "stars": 1,
@@ -10676,7 +10676,7 @@
    "state": "active",
    "first_seen": "2026-11-03",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:19Z",
+   "last_checked": "2026-12-16T02:36:04Z",
    "current_full_name": "niuhuoshan/ai-agent-server",
    "renamed_to": "",
    "stars": 34,
@@ -10707,14 +10707,14 @@
    "lastknown_version": "4.1.0 (POM model)",
    "build": "NONE",
    "build_url": "",
-   "build_checked": "2026-12-16T01:58:57Z"
+   "build_checked": "2026-12-16T02:36:21Z"
   },
   {
    "repo": "xenoterracide/base-template",
    "state": "active",
    "first_seen": "2026-11-05",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:20Z",
+   "last_checked": "2026-12-16T02:36:05Z",
    "current_full_name": "xenoterracide/base-template",
    "renamed_to": "",
    "stars": 0,
@@ -10791,7 +10791,7 @@
    "state": "active",
    "first_seen": "2026-11-11",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:21Z",
+   "last_checked": "2026-12-16T02:36:06Z",
    "current_full_name": "hantsy/quarkus-sandbox",
    "renamed_to": "",
    "stars": 84,
@@ -10811,7 +10811,7 @@
    "state": "active",
    "first_seen": "2026-11-13",
    "last_seen": "2026-12-15",
-   "last_checked": "2026-12-16T01:57:27Z",
+   "last_checked": "2026-12-16T02:36:12Z",
    "current_full_name": "mcc0nnell/jazzerlang",
    "renamed_to": "",
    "stars": 0,
@@ -10823,7 +10823,7 @@
    "lastknown_version": "4.0.0-rc-7",
    "build": "FAILURE",
    "build_url": "https://github.com/mcc0nnell/jazzerlang/actions/runs/43162115512",
-   "build_checked": "2026-12-16T01:59:05Z",
+   "build_checked": "2026-12-16T02:36:28Z",
    "build_workflow": "Java 21 verification"
   },
   {
@@ -10850,7 +10850,7 @@
    "state": "active",
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:04Z",
+   "last_checked": "2026-12-16T02:35:50Z",
    "current_full_name": "GuicedEE/GuicedEEIntelliJPlugin",
    "renamed_to": "",
    "stars": 0,
@@ -10862,7 +10862,7 @@
    "lastknown_version": "4.0.0-rc-7",
    "build": "NONE",
    "build_url": "",
-   "build_checked": "2026-12-16T01:59:01Z"
+   "build_checked": "2026-12-16T02:36:25Z"
   },
   {
    "repo": "GuicedEE/Website",
@@ -10901,7 +10901,7 @@
    "lastknown_version": "4.1.0 (POM model)",
    "build": "FAILURE",
    "build_url": "https://github.com/JWebMP/TypescriptClient/actions/runs/46235910427",
-   "build_checked": "2026-12-16T01:58:52Z",
+   "build_checked": "2026-12-16T02:36:16Z",
    "build_workflow": "JWebMP Typescript Client"
   },
   {
@@ -11139,7 +11139,7 @@
    "state": "active",
    "first_seen": "2026-11-28",
    "last_seen": "2026-11-28",
-   "last_checked": "2026-12-16T01:57:04Z",
+   "last_checked": "2026-12-16T02:35:50Z",
    "current_full_name": "JWebMP/AgCharts",
    "renamed_to": "",
    "stars": 0,
@@ -11158,7 +11158,7 @@
    "state": "active",
    "first_seen": "2026-11-28",
    "last_seen": "2026-12-13",
-   "last_checked": "2026-12-16T01:57:05Z",
+   "last_checked": "2026-12-16T02:35:51Z",
    "current_full_name": "PabloAnimaSola/GestorTareasSistema",
    "renamed_to": "",
    "stars": 0,
@@ -11177,7 +11177,7 @@
    "state": "active",
    "first_seen": "2026-11-28",
    "last_seen": "2026-12-13",
-   "last_checked": "2026-12-16T01:57:06Z",
+   "last_checked": "2026-12-16T02:35:52Z",
    "current_full_name": "YThibos/EDI",
    "renamed_to": "",
    "stars": 1,
@@ -11352,7 +11352,7 @@
    "state": "active",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:21Z",
+   "last_checked": "2026-12-16T02:36:06Z",
    "current_full_name": "Bencomester/restaurant-manager",
    "renamed_to": "",
    "stars": 0,
@@ -11371,7 +11371,7 @@
    "state": "active",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:23Z",
+   "last_checked": "2026-12-16T02:36:08Z",
    "current_full_name": "JihanIsfalana-oss/Praktikum-PBO-A-4525210110-MochammadJihanIsfalana",
    "renamed_to": "",
    "stars": 1,
@@ -11390,7 +11390,7 @@
    "state": "active",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:23Z",
+   "last_checked": "2026-12-16T02:36:08Z",
    "current_full_name": "MichaelSiburian/ifs25007-p5-pbo2026-springboot-cashflow",
    "renamed_to": "",
    "stars": 0,
@@ -11409,7 +11409,7 @@
    "state": "active",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:24Z",
+   "last_checked": "2026-12-16T02:36:09Z",
    "current_full_name": "MichaelSiburian/ifs25007-pbo2026-springboot-cashflow",
    "renamed_to": "",
    "stars": 0,
@@ -11428,7 +11428,7 @@
    "state": "active",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-13",
-   "last_checked": "2026-12-16T01:57:25Z",
+   "last_checked": "2026-12-16T02:36:10Z",
    "current_full_name": "rohithchaitanya/my-maven",
    "renamed_to": "",
    "stars": 0,
@@ -11446,7 +11446,7 @@
    "state": "active",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:25Z",
+   "last_checked": "2026-12-16T02:36:10Z",
    "current_full_name": "seyll11/ifs25058-p5-pbo2026-springboot-cashflow3",
    "renamed_to": "",
    "stars": 0,
@@ -11484,7 +11484,7 @@
    "state": "active",
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:09Z",
+   "last_checked": "2026-12-16T02:35:55Z",
    "current_full_name": "Samusn/m321_coffee_shop",
    "renamed_to": "",
    "stars": 0,
@@ -11503,7 +11503,7 @@
    "state": "active",
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-16",
-   "last_checked": "2026-12-16T01:57:10Z",
+   "last_checked": "2026-12-16T02:35:56Z",
    "current_full_name": "guofengzh/a2a-sdk-grpc-spring",
    "renamed_to": "",
    "stars": 0,
